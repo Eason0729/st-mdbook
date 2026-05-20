@@ -402,3 +402,6 @@ requires-dist = [
     { name = "pdfplumber" },
     { name = "pymupdf" },
 ]
+
+[package.metadata.requires-dev]
+dev = []
