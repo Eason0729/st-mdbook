@@ -1,0 +1,5 @@
+mdbook/book/
+mdbook/src/
+__pycache__/
+.venv/
+*.pyc

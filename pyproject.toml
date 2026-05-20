@@ -1,0 +1,9 @@
+[project]
+name = "stm32-mdbook"
+version = "0.1.0"
+description = "Convert STM32F4 reference manual PDF to mdbook"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf",
+    "pdfplumber",
+]
